@@ -2,6 +2,39 @@
 
 All notable changes to Telepi OS are documented here.
 
+## [2.2.1] — 2026-11-29
+
+A refresh of the web interface: every page opens with the same kind of status card, and you
+can see how much traffic is flowing right now. The system underneath (kernel, drivers, boot
+scripts) is the same as 2.2.0.
+
+### Added
+
+- **Live traffic.** The lines of the Overview diagram move with the traffic passing
+  through them, and the card shows the total download and upload speed. The Internet page
+  and both hotspot pages show the speed on their own adapter, and so does the Wired tab
+- The Internet and hotspot pages show the MAC address of each adapter
+
+### Changed
+
+- **Local Network, DNS Server, SSH Server and VPN Client** open with an illustrated status
+  panel. Restart, clear cache and the on/off switch moved to the top right of the page
+- **Internet, 5 GHz Hotspot and 2.4 GHz Hotspot** have a rearranged top card: the adapter
+  and its temperature gauge on the right, traffic, interface and MAC address along the
+  bottom. The Internet card no longer repeats the signal strength — it is in the network
+  list below
+- **Overview**: the router is drawn with its antennas. The temperature gauge is now called
+  *CPU Temperature*, and the gauges read CPU usage, CPU temperature, memory
+- **DNS Server**: the tabs have icons. *Rewrites* is now *Domain Mapping*, the first tab
+  is now *Settings*, and *Blocklists* / *Allowlists* are *Blocklist* / *Allowlist*
+- Page titles are bold and the line under them is gone
+- The web interface is now version 3.2.0
+
+### Upgrading
+
+Flash the 2.2.1 image — see the
+[Flash Guide](https://github.com/he-ma-com/Telepi/blob/main/docs/flash-guide.md).
+
 ## [2.2.0] — 2026-11-28
 
 The Ethernet port can now be the uplink. Earlier versions never treated a network cable as

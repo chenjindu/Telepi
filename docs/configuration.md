@@ -55,10 +55,10 @@ when the hotel AP hiccups at 3 a.m.
 Network-level filtering applied to every device automatically — nothing to install on clients:
 
 - **Block Ads & Trackers** — one switch blocks ads, trackers and known malicious domains.
-- **Blocklists** — add domains you don't want on your network, such as websites unsuitable
+- **Blocklist** — add domains you don't want on your network, such as websites unsuitable
   for children.
-- **Allowlists** — force a domain through if the filter is too strict.
-- **Rewrites** — give devices on your LAN their own names.
+- **Allowlist** — force a domain through if the filter is too strict.
+- **Domain Mapping** — give devices on your LAN their own names.
 - **Upstream** — choose the upstream DNS servers. A family-safe resolver here filters
   unsuitable content for the whole network.
 - **Force DNS Redirection** — devices that try to use another DNS server are redirected to
