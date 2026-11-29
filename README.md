@@ -47,6 +47,18 @@ client can route the whole network through your VPN.
   <img src="docs/images/webui-wan.png" alt="Telepi web interface — Internet page" width="720">
 </p>
 
+<p align="center">
+  <img src="docs/images/webui-dashboard-light.png" alt="Telepi web interface — overview, light theme" width="720">
+</p>
+
+<p align="center">
+  <img src="docs/images/webui-status-light.png" alt="Telepi web interface — system status, light theme" width="720">
+</p>
+
+<p align="center">
+  <img src="docs/images/webui-wan-light.png" alt="Telepi web interface — Internet page, light theme" width="720">
+</p>
+
 ## Features
 
 | | |
