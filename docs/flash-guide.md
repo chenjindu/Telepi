@@ -7,7 +7,7 @@ From a downloaded image to a booted router. About ten minutes, no Linux knowledg
 Get the latest **Telepi OS** image (`.img.xz`, currently **2.2.0**) from:
 
 - [telepi.com/products](https://telepi.com/products) (recommended), or
-- [GitHub Releases](https://github.com/chenjindu/Telepi/releases/latest)
+- [GitHub Releases](https://github.com/he-ma-com/Telepi/releases/latest)
 
 One image fits both [hardware builds](hardware.md#the-two-builds): Telepi OS 2.1.0 detects the
 WiFi card on every boot and sets up the hotspots to match.
@@ -91,4 +91,4 @@ That's it — your private network is live. Continue with the
 | No Telepi WiFi after 2–3 minutes | Re-verify the SHA256; re-flash; confirm the PSU is 27W (under-powered Pi 5s fail silently) |
 | Flashed fine but no boot (no green LED activity) | Try another microSD card — worn cards flash OK but fail to boot |
 | Hotspot appears but the web UI won't open | Make sure you're connected to the Telepi hotspot, not your old WiFi; type `http://192.168.111.200:8080` in full (`http://`, not `https://`, and the `:8080`) |
-| Anything else | Ask in [Discussions](https://github.com/chenjindu/Telepi/discussions) or file an [Issue](https://github.com/chenjindu/Telepi/issues/new/choose) |
+| Anything else | Ask in [Discussions](https://github.com/he-ma-com/Telepi/discussions) or file an [Issue](https://github.com/he-ma-com/Telepi/issues/new/choose) |

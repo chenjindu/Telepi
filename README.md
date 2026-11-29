@@ -12,8 +12,8 @@
 
 <p align="center">
   <a href="https://telepi.com/products"><img src="https://img.shields.io/badge/Download-Telepi%20OS-blue" alt="Download"></a>
-  <a href="https://github.com/chenjindu/Telepi/releases"><img src="https://img.shields.io/github/v/release/chenjindu/Telepi?label=Latest%20Image" alt="Release"></a>
-  <a href="https://github.com/chenjindu/Telepi/discussions"><img src="https://img.shields.io/badge/Community-Discussions-green" alt="Discussions"></a>
+  <a href="https://github.com/he-ma-com/Telepi/releases"><img src="https://img.shields.io/github/v/release/he-ma-com/Telepi?label=Latest%20Image" alt="Release"></a>
+  <a href="https://github.com/he-ma-com/Telepi/discussions"><img src="https://img.shields.io/badge/Community-Discussions-green" alt="Discussions"></a>
 </p>
 
 ---
@@ -74,7 +74,7 @@ client can route the whole network through your VPN.
 ## Quick Start
 
 1. **Get the hardware** — pick one of the [two builds](#two-builds) below and see the [Hardware List](docs/hardware.md) (Raspberry Pi 5 + off-the-shelf parts)
-2. **Download** the latest Telepi OS image (currently **2.2.0**) from [telepi.com](https://telepi.com/products) or [Releases](https://github.com/chenjindu/Telepi/releases/latest)
+2. **Download** the latest Telepi OS image (currently **2.2.0**) from [telepi.com](https://telepi.com/products) or [Releases](https://github.com/he-ma-com/Telepi/releases/latest)
 3. **Flash** it to a microSD card or SSD — see the [Flash Guide](docs/flash-guide.md)
 4. **Power on**, connect to the `Telepi-5G-XXXX` or `Telepi-2.4G-XXXX` WiFi hotspot (default password: `telepi.com`)
 5. Open **http://192.168.111.200:8080** and log in with `admin` / `telepi.com`
@@ -110,8 +110,8 @@ Product tour with screenshots: [telepi.com/tour](https://telepi.com/tour)
 
 ## Community & Support
 
-- **Questions / discussion** → [GitHub Discussions](https://github.com/chenjindu/Telepi/discussions) — English, 中文, 日本語 all welcome
-- **Bug reports** → [GitHub Issues](https://github.com/chenjindu/Telepi/issues/new/choose)
+- **Questions / discussion** → [GitHub Discussions](https://github.com/he-ma-com/Telepi/discussions) — English, 中文, 日本語 all welcome
+- **Bug reports** → [GitHub Issues](https://github.com/he-ma-com/Telepi/issues/new/choose)
 - **Website** → [telepi.com](https://telepi.com)
 
 ## Telepi OS
@@ -130,4 +130,4 @@ everything a portable router needs pre-installed and pre-configured.
 
 ---
 
-*A personal infrastructure project by [Jindu Chen](https://github.com/chenjindu), shared with the world.*
+*A personal infrastructure project by [Jindu Chen](https://github.com/he-ma-com), shared with the world.*

@@ -32,7 +32,7 @@ a way to get online and decided what the port was for by themselves.
 ### Upgrading
 
 Flash the 2.2.0 image — see the
-[Flash Guide](https://github.com/chenjindu/Telepi/blob/main/docs/flash-guide.md).
+[Flash Guide](https://github.com/he-ma-com/Telepi/blob/main/docs/flash-guide.md).
 
 ## [2.1.0] — 2026-11-27
 
@@ -90,7 +90,7 @@ adapters have not been tested.
 ### Upgrading
 
 Flash the 2.1.0 image — see the
-[Flash Guide](https://github.com/chenjindu/Telepi/blob/main/docs/flash-guide.md).
+[Flash Guide](https://github.com/he-ma-com/Telepi/blob/main/docs/flash-guide.md).
 
 ## [2.0.1] — 2026-11-25
 
@@ -108,7 +108,7 @@ Flash the 2.1.0 image — see the
 ### Upgrading
 
 Flash the 2.0.1 image — see the
-[Flash Guide](https://github.com/chenjindu/Telepi/blob/main/docs/flash-guide.md).
+[Flash Guide](https://github.com/he-ma-com/Telepi/blob/main/docs/flash-guide.md).
 
 ## [2.0.0] — 2026-11-22
 
