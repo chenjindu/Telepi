@@ -2,6 +2,38 @@
 
 All notable changes to Telepi OS are documented here.
 
+## [2.2.0] — 2026-11-28
+
+The Ethernet port can now be the uplink. Earlier versions never treated a network cable as
+a way to get online and decided what the port was for by themselves.
+
+### Added
+
+- **Wired upstream.** The Internet page has a new choice of upstream: wireless or wired.
+  Wireless is the default
+  - *Wireless upstream*: the USB adapter joins an upstream WiFi, and the Ethernet port
+    serves your own wired devices
+  - *Wired upstream*: plug the Ethernet port into a modem or another router; the upstream
+    WiFi is switched off
+- The Overview diagram follows the upstream you picked: with wired upstream the uplink is
+  the Ethernet port, and with wireless upstream the port appears below as part of your
+  network
+
+### Changed
+
+- **Switching connects first, then disconnects.** The current connection stays up until
+  the new upstream is working; if the new one cannot connect, nothing changes
+- Telepi no longer guesses the role of the Ethernet port. Settings saved by older versions
+  are treated as wireless upstream
+- With wireless upstream, if the Ethernet port turns out to be plugged into another router
+  or modem (something on the cable hands out addresses), the port is kept out of your
+  local network
+
+### Upgrading
+
+Flash the 2.2.0 image — see the
+[Flash Guide](https://github.com/chenjindu/Telepi/blob/main/docs/flash-guide.md).
+
 ## [2.1.0] — 2026-11-27
 
 One image now fits every supported WiFi card. Telepi OS looks at the hardware on each boot

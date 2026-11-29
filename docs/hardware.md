@@ -91,7 +91,7 @@ model name before buying: similar names can hide a different chip.
    throttle it badly).
 5. Insert the flashed microSD / connect the SSD, close the case, connect power. Done.
 
-Both builds use the same Telepi OS 2.1.0 image — see the [Flash Guide](flash-guide.md).
+Both builds use the same Telepi OS image — see the [Flash Guide](flash-guide.md).
 You can also move from Build 1 to Build 2 later: swap the HAT and the card, keep the microSD
 card, and Telepi OS sets up the hotspots for the new card on the next boot. Hotspot names and
 passwords are kept.
