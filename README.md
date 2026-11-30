@@ -99,6 +99,22 @@ differ in the WiFi card that makes your hotspots, and the HAT that holds it.
 Telepi 2.1.0 detects the hardware on every boot, so one image fits both builds.
 Full parts list with pictures: [Hardware List](docs/hardware.md).
 
+## Speed
+
+<p align="center">
+  <img src="docs/images/speedtest.png" alt="Speed test through Telepi: 501.5 Mbps download, 344.2 Mbps upload, 6 ms latency" width="360">
+</p>
+
+The full speed of a 500 Mbps line, measured through Telepi over two wireless hops:
+
+- **Telepi** — Build 2 (AW7915-NPD), repeating the home router's WiFi through an ALFA AWUS036AXML
+  USB adapter, one wall away from that router
+- **Client** — a MacBook Air 13 (M5) on Telepi's hotspot, in another room
+- **Line** — 500 Mbps
+
+One measurement on one setup. Your numbers depend on the upstream connection, the distance
+and the walls in between.
+
 ## Documentation
 
 - [Architecture](docs/architecture.md) — network topology and system design
