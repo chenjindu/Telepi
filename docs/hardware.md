@@ -17,7 +17,6 @@ All parts are off-the-shelf and available worldwide (Amazon links on
 | 2.4G hotspot | Pi 5 onboard WiFi, WiFi 4 | AW card, WiFi 6 |
 | Pi 5 onboard WiFi | Runs the 2.4G hotspot | Switched off |
 | Upstream WiFi | USB adapter (same in both builds) | USB adapter (same in both builds) |
-| Telepi | 2.0.1, or 2.1.0 and later | **2.1.0 and later** |
 
 **Build 1 — Starter.** The hotspots come from ordinary WiFi cards, the kind made for laptops,
 working as access points. The 5G hotspot works well. The 2.4G hotspot is weak: it comes from
@@ -27,8 +26,8 @@ the Pi 5's onboard WiFi, which has only a small antenna on the board, inside the
 Both are stable and reliable, and both use the external antennas. This is the build to choose
 if you depend on the 2.4G hotspot.
 
-Telepi 2.1.0 looks at the hardware on every boot and sets itself up for whichever build
-it finds, so both builds use the same image. Telepi 2.0.1 works with Build 1 only.
+Telepi looks at the hardware on every boot and sets itself up for whichever build
+it finds, so both builds use the same image.
 
 > We build and test Build 2 with the **AW7915-NPD**. The AW7916-NPD uses the same driver and
 > is set up the same way, but we have not tested it yet.

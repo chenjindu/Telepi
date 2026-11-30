@@ -19,7 +19,7 @@ single version number, starting with 2.3.0.
 ### Changed
 
 - **One version number.** The About page shows a single version. The web interface and the
-  DNS service no longer have numbers of their own (they were 3.2.0 and 2.0.2)
+  DNS service no longer have numbers of their own
 - **About** shows the version and the system the image is based on; **Overview** shows the
   same system name in its *OS* row
 - The image file is named `YYYY-MM-DD-telepi-X.Y.Z-arm64.img.xz`

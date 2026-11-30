@@ -94,9 +94,8 @@ differ in the WiFi card that makes your hotspots, and the HAT that holds it.
 | 5G hotspot | MT7922 | AW card |
 | 2.4G hotspot | Pi 5 onboard WiFi | AW card |
 | In short | Ordinary WiFi cards working as access points; the 2.4G hotspot is weak | A chip made for access points; both hotspots are stable and reliable |
-| Telepi | 2.0.1, or 2.1.0 and later | 2.1.0 and later |
 
-Telepi 2.1.0 detects the hardware on every boot, so one image fits both builds.
+Telepi detects the hardware on every boot, so one image fits both builds.
 Full parts list with pictures: [Hardware List](docs/hardware.md).
 
 ## Speed

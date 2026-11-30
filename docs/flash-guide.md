@@ -9,13 +9,8 @@ Get the latest **Telepi** image (`.img.xz`, currently **2.3.0**) from:
 - [telepi.com/products](https://telepi.com/products) (recommended), or
 - [GitHub Releases](https://github.com/he-ma-com/Telepi/releases/latest)
 
-One image fits both [hardware builds](hardware.md#the-two-builds): Telepi 2.1.0 detects the
+One image fits both [hardware builds](hardware.md#the-two-builds): Telepi detects the
 WiFi card on every boot and sets up the hotspots to match.
-
-| Telepi | Build 1 — Starter (MT7922) | Build 2 — Pro (AW7915-NPD / AW7916-NPD) |
-|---|---|---|
-| 2.1.0 and later | Yes | Yes |
-| 2.0.1 | Yes | No |
 
 ## 2. Verify the checksum
 
