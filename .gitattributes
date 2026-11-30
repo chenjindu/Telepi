@@ -1,0 +1,3 @@
+# Leave the screenshots and product pictures out of the "Source code" archives
+# that GitHub attaches to every release. They stay in the repository itself.
+docs/images export-ignore
