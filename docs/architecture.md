@@ -1,6 +1,6 @@
 # Architecture
 
-How Telepi sits in your network, and how Telepi OS is put together.
+How Telepi sits in your network, and how the Telepi image is put together.
 
 ## Network Topology
 
@@ -36,7 +36,7 @@ Key properties:
 
 ## Software Stack
 
-Telepi OS is based on **Raspberry Pi OS Lite** (Debian, arm64) with everything
+The Telepi image is **Raspberry Pi OS Lite** (Debian, arm64) with everything
 pre-installed and pre-wired:
 
 ```
@@ -49,7 +49,7 @@ pre-installed and pre-wired:
 │  DNS server with filtering                          │
 │  VPN client (WireGuard)                             │
 ├─────────────────────────────────────────────────────┤
-│  Telepi OS base (Raspberry Pi OS Lite, arm64)       │
+│  Base system: Raspberry Pi OS Lite (arm64)          │
 │  Watchdogs: WiFi reconnection, USB adapter recovery │
 │  SSH server                                         │
 └─────────────────────────────────────────────────────┘
@@ -66,7 +66,7 @@ Notes:
 
 Telepi comes in two builds. The upstream radio is the same; the hotspots differ.
 
-**Build 1 — Starter** (Telepi OS 2.0.1, or 2.1.0 and later)
+**Build 1 — Starter** (Telepi 2.0.1, or 2.1.0 and later)
 
 | Radio | Hardware | Role |
 |---|---|---|
@@ -74,7 +74,7 @@ Telepi comes in two builds. The upstream radio is the same; the hotspots differ.
 | #2 | MT7922 M.2 card on the PCIe to M.2 HAT | 5 GHz hotspot |
 | #3 | Raspberry Pi 5 onboard WiFi | 2.4 GHz hotspot |
 
-**Build 2 — Pro** (Telepi OS 2.1.0 and later)
+**Build 2 — Pro** (Telepi 2.1.0 and later)
 
 | Radio | Hardware | Role |
 |---|---|---|
@@ -87,7 +87,7 @@ no bandwidth halving, no mode switching. In Build 1 the hotspots come from ordin
 cards working as access points, and the 2.4 GHz hotspot from the onboard WiFi is weak.
 In Build 2 a chip made for access points runs both hotspots.
 
-Telepi OS 2.1.0 detects which build it is running on at every boot and sets up the hotspots
+Telepi 2.1.0 detects which build it is running on at every boot and sets up the hotspots
 to match. See the [Hardware List](hardware.md) for the exact parts.
 
 ## The Ethernet Port

@@ -1,5 +1,5 @@
 name: Feature Request
-description: Suggest an idea or improvement for Telepi OS
+description: Suggest an idea or improvement for Telepi
 labels: [enhancement]
 body:
   - type: textarea

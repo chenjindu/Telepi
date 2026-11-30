@@ -1,6 +1,6 @@
 # Changelog
 
-All notable changes to Telepi OS are documented here.
+All notable changes to Telepi are documented here.
 
 ## [2.2.1] — 2026-11-29
 
@@ -69,7 +69,7 @@ Flash the 2.2.0 image — see the
 
 ## [2.1.0] — 2026-11-27
 
-One image now fits every supported WiFi card. Telepi OS looks at the hardware on each boot
+One image now fits every supported WiFi card. Telepi looks at the hardware on each boot
 and sets up the hotspots to match, so there is no longer a separate image per card.
 
 ### Added
@@ -93,8 +93,7 @@ and sets up the hotspots to match, so there is no longer a separate image per ca
 - Faster boot: about 10 seconds with the AW7915-NPD (2.0.1 took about 15 seconds with the
   MT7922)
 - Built on Raspberry Pi OS Lite 2026-10-06, kernel 6.18.50
-- The image file name no longer ends in `_7922` and now carries the version:
-  `2026-11-27-telepi-os-2.1.0-arm64.img.xz`
+- The image file name no longer ends in `_7922` and now carries the version
 - The WAN page shows the last list of networks at once and rescans only when the list is old
 - The kernel package is held back from `apt upgrade`, because the WiFi drivers in the
   image are built for this exact kernel
@@ -136,7 +135,7 @@ Flash the 2.1.0 image — see the
 
 - Built on a newer Raspberry Pi OS base image (kernel 6.12.75)
 - System logs are kept across reboots
-- Web UI 3.0.1: the About page shows the Telepi OS version
+- Web UI 3.0.1: the About page shows the version of the image
 
 ### Upgrading
 
@@ -145,8 +144,7 @@ Flash the 2.0.1 image — see the
 
 ## [2.0.0] — 2026-11-22
 
-The product is now **Telepi**, and the system image is **Telepi OS**
-(previously HelpRouter and HelpOS Router Edition). 2.0.0 focuses on being a portable router
+The product is now **Telepi** (previously HelpRouter and HelpOS Router Edition). 2.0.0 focuses on being a portable router
 and nothing else.
 
 ### Changed

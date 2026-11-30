@@ -4,15 +4,15 @@ From a downloaded image to a booted router. About ten minutes, no Linux knowledg
 
 ## 1. Download the image
 
-Get the latest **Telepi OS** image (`.img.xz`, currently **2.2.1**) from:
+Get the latest **Telepi** image (`.img.xz`, currently **2.2.1**) from:
 
 - [telepi.com/products](https://telepi.com/products) (recommended), or
 - [GitHub Releases](https://github.com/he-ma-com/Telepi/releases/latest)
 
-One image fits both [hardware builds](hardware.md#the-two-builds): Telepi OS 2.1.0 detects the
+One image fits both [hardware builds](hardware.md#the-two-builds): Telepi 2.1.0 detects the
 WiFi card on every boot and sets up the hotspots to match.
 
-| Telepi OS | Build 1 — Starter (MT7922) | Build 2 — Pro (AW7915-NPD / AW7916-NPD) |
+| Telepi | Build 1 — Starter (MT7922) | Build 2 — Pro (AW7915-NPD / AW7916-NPD) |
 |---|---|---|
 | 2.1.0 and later | Yes | Yes |
 | 2.0.1 | Yes | No |
@@ -24,12 +24,12 @@ it rules out corrupted downloads, which are the #1 cause of "it doesn't boot".
 
 **Windows (PowerShell):**
 ```powershell
-Get-FileHash .\YYYY-MM-DD-telepi-os-X.Y.Z-arm64.img.xz -Algorithm SHA256
+Get-FileHash .\YYYY-MM-DD-telepi-X.Y.Z-arm64.img.xz -Algorithm SHA256
 ```
 
 **macOS / Linux:**
 ```bash
-shasum -a 256 YYYY-MM-DD-telepi-os-X.Y.Z-arm64.img.xz
+shasum -a 256 YYYY-MM-DD-telepi-X.Y.Z-arm64.img.xz
 ```
 
 Compare the output with the checksum shown next to the download. They must match exactly.
@@ -44,7 +44,7 @@ Use either tool — both accept `.img.xz` directly, no need to decompress:
 2. *Choose Device* → Raspberry Pi 5
 3. *Choose OS* → *Use custom* → select the downloaded `.img.xz`
 4. *Choose Storage* → your microSD card or USB-attached SSD
-5. When asked about OS customisation, choose **No** — Telepi OS ships pre-configured
+5. When asked about OS customisation, choose **No** — the Telepi image ships pre-configured
 6. Write and wait for verification to finish
 
 **balenaEtcher**

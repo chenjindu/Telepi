@@ -6,12 +6,12 @@
 
 <p align="center">
   <b>Portable Router = WiFi Repeater + WiFi Router.</b><br>
-  A Raspberry Pi 5 based portable router, powered by <b>Telepi OS</b>.<br>
+  A Raspberry Pi 5 based portable router, built from one free, ready-to-flash image.<br>
   <a href="https://telepi.com/">https://telepi.com/</a>
 </p>
 
 <p align="center">
-  <a href="https://telepi.com/products"><img src="https://img.shields.io/badge/Download-Telepi%20OS-blue" alt="Download"></a>
+  <a href="https://telepi.com/products"><img src="https://img.shields.io/badge/Download-Telepi-blue" alt="Download"></a>
   <a href="https://github.com/he-ma-com/Telepi/releases"><img src="https://img.shields.io/github/v/release/he-ma-com/Telepi?label=Latest%20Image" alt="Release"></a>
   <a href="https://github.com/he-ma-com/Telepi/discussions"><img src="https://img.shields.io/badge/Community-Discussions-green" alt="Discussions"></a>
 </p>
@@ -20,7 +20,7 @@
 
 ## What is Telepi?
 
-Telepi is a pocket-sized router you build yourself: flash the free **Telepi OS** image
+Telepi is a pocket-sized router you build yourself: flash the free **Telepi** image
 to a Raspberry Pi 5, power it on, and you own a portable WiFi router that travels with you.
 
 Wherever you are — a hotel, an Airbnb, a co-working space, a rented apartment, or at home — Telepi
@@ -74,7 +74,7 @@ client can route the whole network through your VPN.
 ## Quick Start
 
 1. **Get the hardware** — pick one of the [two builds](#two-builds) below and see the [Hardware List](docs/hardware.md) (Raspberry Pi 5 + off-the-shelf parts)
-2. **Download** the latest Telepi OS image (currently **2.2.1**) from [telepi.com](https://telepi.com/products) or [Releases](https://github.com/he-ma-com/Telepi/releases/latest)
+2. **Download** the latest Telepi image (currently **2.2.1**) from [telepi.com](https://telepi.com/products) or [Releases](https://github.com/he-ma-com/Telepi/releases/latest)
 3. **Flash** it to a microSD card or SSD — see the [Flash Guide](docs/flash-guide.md)
 4. **Power on**, connect to the `Telepi-5G-XXXX` or `Telepi-2.4G-XXXX` WiFi hotspot (default password: `telepi.com`)
 5. Open **http://192.168.111.200:8080** and log in with `admin` / `telepi.com`
@@ -94,9 +94,9 @@ differ in the WiFi card that makes your hotspots, and the HAT that holds it.
 | 5G hotspot | MT7922 | AW card |
 | 2.4G hotspot | Pi 5 onboard WiFi | AW card |
 | In short | Ordinary WiFi cards working as access points; the 2.4G hotspot is weak | A chip made for access points; both hotspots are stable and reliable |
-| Telepi OS | 2.0.1, or 2.1.0 and later | 2.1.0 and later |
+| Telepi | 2.0.1, or 2.1.0 and later | 2.1.0 and later |
 
-Telepi OS 2.1.0 detects the hardware on every boot, so one image fits both builds.
+Telepi 2.1.0 detects the hardware on every boot, so one image fits both builds.
 Full parts list with pictures: [Hardware List](docs/hardware.md).
 
 ## Documentation
@@ -114,17 +114,17 @@ Product tour with screenshots: [telepi.com/tour](https://telepi.com/tour)
 - **Bug reports** → [GitHub Issues](https://github.com/he-ma-com/Telepi/issues/new/choose)
 - **Website** → [telepi.com](https://telepi.com)
 
-## Telepi OS
+## The Telepi image
 
-Telepi OS is the operating system that powers Telepi — based on Raspberry Pi OS Lite, with
-everything a portable router needs pre-installed and pre-configured.
+The Telepi image is Raspberry Pi OS Lite with the Telepi software pre-installed and
+pre-configured — everything a portable router needs, ready to flash.
 
 ## License & Distribution
 
 - The **documentation** in this repository is licensed under the [MIT License](LICENSE).
-- The **Telepi OS image** is distributed free of charge for personal and commercial use, as a binary
-  image. The Telepi OS source code is not published; this repository is the official distribution
-  and documentation home of the product.
+- The **Telepi image** is distributed free of charge for personal and commercial use. The source
+  code of the Telepi software itself (the web interface and the DNS service) is not published;
+  this repository is the official distribution and documentation home of the product.
 - The image is built on Raspberry Pi OS Lite and includes open-source components, each governed
   by its own license.
 

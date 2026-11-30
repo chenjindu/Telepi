@@ -1,11 +1,11 @@
 name: Bug Report
-description: Something in Telepi OS isn't working as expected
+description: Something in Telepi isn't working as expected
 labels: [bug]
 body:
   - type: input
     id: version
     attributes:
-      label: Telepi OS version
+      label: Telepi version
       description: The image version you downloaded (shown on the download page), e.g. 2.2.1
       placeholder: "2.2.1"
     validations:

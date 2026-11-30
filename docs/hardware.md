@@ -17,7 +17,7 @@ All parts are off-the-shelf and available worldwide (Amazon links on
 | 2.4G hotspot | Pi 5 onboard WiFi, WiFi 4 | AW card, WiFi 6 |
 | Pi 5 onboard WiFi | Runs the 2.4G hotspot | Switched off |
 | Upstream WiFi | USB adapter (same in both builds) | USB adapter (same in both builds) |
-| Telepi OS | 2.0.1, or 2.1.0 and later | **2.1.0 and later** |
+| Telepi | 2.0.1, or 2.1.0 and later | **2.1.0 and later** |
 
 **Build 1 — Starter.** The hotspots come from ordinary WiFi cards, the kind made for laptops,
 working as access points. The 5G hotspot works well. The 2.4G hotspot is weak: it comes from
@@ -27,8 +27,8 @@ the Pi 5's onboard WiFi, which has only a small antenna on the board, inside the
 Both are stable and reliable, and both use the external antennas. This is the build to choose
 if you depend on the 2.4G hotspot.
 
-Telepi OS 2.1.0 looks at the hardware on every boot and sets itself up for whichever build
-it finds, so both builds use the same image. Telepi OS 2.0.1 works with Build 1 only.
+Telepi 2.1.0 looks at the hardware on every boot and sets itself up for whichever build
+it finds, so both builds use the same image. Telepi 2.0.1 works with Build 1 only.
 
 > We build and test Build 2 with the **AW7915-NPD**. The AW7916-NPD uses the same driver and
 > is set up the same way, but we have not tested it yet.
@@ -64,7 +64,7 @@ M.2 cards with the MT7925 chip are not supported: the card was unstable as a hot
 
 The upstream radio is the same in both builds, and it is the one part where you have a choice
 of brands. What matters is the chip: a **MediaTek MT7921AU** (Linux driver `mt7921u`, included
-in Telepi OS).
+in the Telepi image).
 
 | Picture | Brand | Model | Chip |
 |---------|---|---|---|
@@ -91,14 +91,14 @@ model name before buying: similar names can hide a different chip.
    throttle it badly).
 5. Insert the flashed microSD / connect the SSD, close the case, connect power. Done.
 
-Both builds use the same Telepi OS image — see the [Flash Guide](flash-guide.md).
+Both builds use the same Telepi image — see the [Flash Guide](flash-guide.md).
 You can also move from Build 1 to Build 2 later: swap the HAT and the card, keep the microSD
-card, and Telepi OS sets up the hotspots for the new card on the next boot. Hotspot names and
+card, and Telepi sets up the hotspots for the new card on the next boot. Hotspot names and
 passwords are kept.
 
 ## Minimal Build (reduced feature set)
 
-No PCIe HAT / WiFi card / USB adapter at hand? Telepi OS also boots on a **bare Raspberry Pi 5**.
+No PCIe HAT / WiFi card / USB adapter at hand? The Telepi image also boots on a **bare Raspberry Pi 5**.
 The onboard WiFi provides the 2.4G hotspot, and DNS filtering and VPN work as usual — but there
 is no 5G hotspot, and without the USB adapter there is no radio left for the upstream, so plug
 a wired Ethernet uplink into the Gigabit port. This is not a configuration we build and test
