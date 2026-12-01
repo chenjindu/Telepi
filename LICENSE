@@ -1,6 +1,17 @@
-﻿MIT License
+﻿This repository holds two different things, under different terms:
+
+  1. the documentation in this repository   - MIT License
+  2. the Telepi image published in Releases - Telepi Image License (not MIT)
 
 Copyright (c) 2026 Jindu Chen
+
+
+======================================================================
+1. Documentation - MIT License
+======================================================================
+
+This part applies to the documentation files in this repository (the
+"Software" in the text below). It does not apply to the Telepi image.
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -19,3 +30,49 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+
+======================================================================
+2. The Telepi image - Telepi Image License
+======================================================================
+
+This part applies to the Telepi image: the ready-to-flash system image
+published in this repository's Releases and on https://telepi.com, and the
+Telepi software inside it (the web interface and the DNS service).
+
+Personal use
+
+You may download the Telepi image and use it free of charge for personal,
+non-commercial purposes, on any number of devices that you own.
+
+Commercial use
+
+Commercial use requires a written license from the copyright holder.
+Commercial use means:
+
+  - any use by or for a business, including use inside the business;
+  - preinstalling the image on devices that are sold, rented or given away
+    as part of a commercial offer;
+  - redistributing the image, changed or unchanged;
+  - installing, deploying or operating it for customers.
+
+For a commercial license, write to sales@telepi.com.
+
+Other conditions
+
+  - The source code of the Telepi software is not published. You may not
+    reverse engineer, decompile or disassemble it, except where the law
+    gives you that right regardless of these terms.
+  - The image is built on Raspberry Pi OS Lite and includes open-source
+    components. Each of those is governed by its own license, which these
+    terms do not change; the license files are kept inside the image.
+  - These terms apply to each version of the image published with them.
+
+No warranty
+
+THE TELEPI IMAGE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE TELEPI IMAGE OR ITS USE.

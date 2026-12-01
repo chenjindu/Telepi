@@ -135,8 +135,11 @@ pre-configured — everything a portable router needs, ready to flash.
 
 ## License & Distribution
 
-- The **documentation** in this repository is licensed under the [MIT License](LICENSE).
-- The **Telepi image** is distributed free of charge for personal and commercial use. The source
+- The **documentation** in this repository is licensed under the MIT License (part 1 of [LICENSE](LICENSE)).
+- The **Telepi image** is free for personal, non-commercial use. Commercial use requires a
+  license: that covers any use by or for a business, preinstalling the image on devices that
+  are sold, redistributing the image, and deploying it for customers. For a commercial license,
+  write to [sales@telepi.com](mailto:sales@telepi.com). The full terms are in [LICENSE](LICENSE). The source
   code of the Telepi software itself (the web interface and the DNS service) is not published;
   this repository is the official distribution and documentation home of the product.
 - The image is built on Raspberry Pi OS Lite and includes open-source components, each governed
