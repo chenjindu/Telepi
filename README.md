@@ -33,7 +33,11 @@ Your devices connect to the same network name and password everywhere, no matter
 2. **WiFi Router** — your own 5G + 2.4G private network with its own LAN
 
 A built-in DNS server filters ads and unsuitable websites for every device, and a WireGuard
-client can route the whole network through your VPN.
+client can route the whole network through your VPN. The Network Activity page shows which
+sites each device looks up.
+
+Telepi is free. [Telepi Pro](https://telepi.com/pro) is an optional one-time upgrade that keeps
+a longer Network Activity history and exports it.
 
 <p align="center">
   <img src="docs/images/webui-dashboard-light.png" alt="Telepi web interface — overview, light theme" width="720">
@@ -74,7 +78,7 @@ client can route the whole network through your VPN.
 ## Quick Start
 
 1. **Get the hardware** — pick one of the [two builds](#two-builds) below and see the [Hardware List](docs/hardware.md) (Raspberry Pi 5 + off-the-shelf parts)
-2. **Download** the latest Telepi image (currently **2.3.0**) from [telepi.com](https://telepi.com/products) or [Releases](https://github.com/he-ma-com/Telepi/releases/latest)
+2. **Download** the latest Telepi image (currently **2.4.0**) from [telepi.com](https://telepi.com/products) or [Releases](https://github.com/he-ma-com/Telepi/releases/latest)
 3. **Flash** it to a microSD card or SSD — see the [Flash Guide](docs/flash-guide.md)
 4. **Power on**, connect to the `Telepi-5G-XXXX` or `Telepi-2.4G-XXXX` WiFi hotspot (default password: `telepi.com`)
 5. Open **http://192.168.111.200:8080** and log in with `admin` / `telepi.com`
